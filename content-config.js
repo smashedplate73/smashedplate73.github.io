@@ -79,7 +79,7 @@ const SiteContent = {
             name: "Reference Sheet",
             priceRange: "£50+",
             baseOptions: [
-                "Full body angle + close up + 3-5 expressions - £50",
+                "Full body angle + close up or 3-5 expressions - £50",
                 "Back full body angle - £30",
                 "Full body side angle - £15",
                 "Accessory / close up - £10",
