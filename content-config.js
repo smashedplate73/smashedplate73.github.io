@@ -100,7 +100,7 @@ const SiteContent = {
         "NSFW content - +50% starting price",
         "Gradient + simple pattern background - FREE",
         "Simple background - +£10",
-        "Complex background - +£25"
+        "Complex/Painted background - +£25"
     ],
     
     // Special Offers
